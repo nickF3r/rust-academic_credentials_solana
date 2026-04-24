@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "solana:credential-12345",
+  "recipient": {
+    "type": "email",
+    "identity": "estudiante@example.com"
+  },
+  "badge": {
+    "name": "Máster en Blockchain",
+    "description": "Completó exitosamente el programa de Máster",
+    "issuer": {
+      "name": "Universidad Tecnológica",
+      "id": "4kZ7cBaDJrXj5rKLjvPBiR7K8XpPZy8Y3vJ5mK2p"
+    }
+  },
+  "issuedOn": "2025-06-15T10:30:00Z",
+  "verification": {
+    "type": "SolanaSignature",
+    "publicKey": "4kZ7cBaDJrXj5rKLjvPBiR7K8XpPZy8Y3vJ5mK2p"
+  }
+}
